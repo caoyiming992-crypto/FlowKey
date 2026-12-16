@@ -1,0 +1,32 @@
+name: Attach verified FlowKey 0.4 APK to release
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/attach-apk-0.4.yml']
+
+permissions:
+  contents: write
+
+jobs:
+  upload:
+    if: github.repository == 'caoyiming992-crypto/FlowKey'
+    runs-on: ubuntu-latest
+    timeout-minutes: 7
+    steps:
+      - name: Reassemble and check the original signed build
+        run: |
+          set -euo pipefail
+          git init -q
+          git fetch --depth=1 https://github.com/caoyiming992-crypto/FlowKey.git 895a82212aa8ba7effcce22c7868bd8d0a1523c8
+          git checkout FETCH_HEAD -- install
+          cd install
+          cat FlowKey-0.4-arm64.apk.00{1,2,3} > FlowKey-0.4-arm64.apk
+          echo 'a1a3b7b87cf3a1c31456e754dc1c8538dca6dbcbc692c95a7eeefad64739349c  FlowKey-0.4-arm64.apk' | sha256sum -c -
+          sha256sum -c SHA256SUMS.txt
+      - name: Attach only to the draft without replacing any assets
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          test "$(gh release view v0.4.0 -R "$GITHUB_REPOSITORY" --json isDraft --jq '.isDraft')" = true
+          gh release upload v0.4.0 -R "$GITHUB_REPOSITORY" install/FlowKey-0.4-arm64.apk install/SHA256SUMS.txt
