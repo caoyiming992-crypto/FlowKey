@@ -1,0 +1,39 @@
+Flow 语音输入法 0.4 · 数据与软件来源
+
+拼音数据
+Copyright (C) 2009 The Android Open Source Project. Apache License 2.0.
+https://github.com/lizhangqu/PinyinIME/tree/8fb1dfd87d6b415a24f586721f9c3efe020e91f9/app/src/main/cpp
+由 rawdict_utf16_65105_freq.txt 筛选简体，添加日常聊天词，生成全拼及首字母索引。未沿用原键盘或商标。
+
+语音识别
+Vosk Android 0.3.75 and vosk-model-small-cn-0.22, Alpha Cephei, Apache License 2.0.
+https://github.com/alphacep/vosk-api
+https://alphacephei.com/vosk/models
+JNA 5.17.0, JNA contributors, Apache License 2.0 option.
+https://github.com/java-native-access/jna
+
+离线翻译
+OPUS-MT zh-en, Language Technology Research Group, University of Helsinki (Helsinki-NLP), CC BY 4.0.
+https://huggingface.co/Helsinki-NLP/opus-mt-zh-en
+Quantized ONNX conversion by Xenova, revision 39d480d52a9ea3065a1f117adfe4dbc55de10e6f.
+https://huggingface.co/Xenova/opus-mt-zh-en
+沿用量化权重，共用词嵌入矩阵，预优化为 ORT 格式并无损压缩。修改解码图以仅计算末位词元、筛选候选并用浮点复算。将词表和分数转存为二进制，在本机分词和解码。
+Microsoft ONNX Runtime Android 1.22.0, MIT.
+https://github.com/microsoft/onnxruntime
+
+独立俚语数据库 assets/slang.db
+© English Wiktionary contributors, CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
+https://en.wiktionary.org/ 及 https://kaikki.org/dictionary/English/
+Wiktionary dump 2026-10-01. Structured extraction by Kaikki / Wiktextract 2026-10-30.
+Tatu Ylonen. Wiktextract: Wiktionary as Machine-Readable Structured Data. LREC 2022.
+所做改动包括按 slang、hip-hop 及 African-American 分类筛选释义，保留标签并缩写为 AAE，以 SQLite 重排。单独的衍生数据库按 CC BY-SA 4.0 共享。各词条及贡献历史可在 https://en.wiktionary.org/wiki/词条 查询。词义反映不同年代、地域及群体的用法，部分释义可能含成人或冒犯性语言。
+
+语法及用法参考
+https://ygdp.yale.edu/phenomena/invariant-be
+https://en.wiktionary.org/wiki/Appendix:Hip_hop_slang
+https://en.wiktionary.org/wiki/Category:African-American_Vernacular_English
+中文场景提示和三种英语风格的例句另行编写。
+
+扩充词表
+结巴分词 0.42.1（MIT，https://github.com/fxsjy/jieba）、pypinyin 0.55.0（MIT，https://github.com/mozillazg/python-pinyin）。筛选常用多字词，生成简拼、全拼、混拼与前缀接续索引。
+英文补全词频取自 Robyn Speer 等的 wordfreq 3.1.1。筛选、调整部分顺序后生成 english.bin，英文派生词表按 CC BY-SA 4.0 共享。详细来源及 SUBTLEX 等数据贡献者见 wordfreq.txt。

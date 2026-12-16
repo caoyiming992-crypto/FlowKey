@@ -1,0 +1,61 @@
+你好/嗨/哈喽|Hey, what's up?|Hey!|Hello.
+在吗/你在吗|You around?|Are you there?|Are you available?
+你好吗/最近怎么样/你最近怎么样|How you been?|How've you been?|How have you been?
+你在干嘛/你干嘛呢/你在干什么/在干嘛/干嘛呢|What you up to?|What are you up to?|What are you doing?
+你还好吗/你没事吧|You good?|Are you okay?|Are you all right?
+你在哪/你在哪里/你在哪儿|Where you at?|Where are you?|Where are you now?
+我马上到/马上到/我快到了|I'm almost there.|I'll be there in a minute.|I will be there shortly.
+我在路上/我已经在路上了|I'm on my way.|I'm on my way.|I am on my way.
+我马上过去/我现在就过去|I'm pulling up now.|I'm heading over now.|I am on my way over.
+你到了告诉我/到了告诉我/到了跟我说一声|Hit me up when you get here.|Let me know when you get here.|Please let me know when you arrive.
+有空联系我/有空给我发消息|Hit me up when you're free.|Text me when you're free.|Please contact me when you have time.
+待会儿聊/回头聊/回头再聊|Catch you later.|Talk to you later.|Let's talk later.
+一会儿见/待会儿见|Catch you in a bit.|See you in a bit.|See you shortly.
+明天见|Catch you tomorrow.|See you tomorrow.|See you tomorrow.
+你今晚有空吗/今晚有空吗/你今天晚上有空吗/今天晚上有空吗|You free tonight?|Are you free tonight?|Are you available this evening?
+今晚一起出去玩吗/晚上一起出去玩吗/今天晚上一起出去玩吗|You tryna hang out tonight?|Wanna hang out tonight?|Would you like to go out tonight?
+今晚一起吃饭吗/晚上一起吃饭吗/晚上一起吃个饭吗|You down to grab a bite tonight?|Wanna grab dinner tonight?|Would you like to have dinner this evening?
+一起吃饭吗/要不要一起吃饭|You down to grab a bite?|Wanna grab something to eat?|Would you like to have a meal together?
+今晚出来玩吗/今晚出来玩不玩|You coming out tonight?|Are you coming out tonight?|Will you be joining us tonight?
+走吧/咱们走吧|Let's roll.|Let's go.|Let's get going.
+算我一个/我也去/我加入|I'm down.|Count me in.|I would like to join.
+我不去了/我就不去了|I'm gonna sit this one out.|I'll pass this time.|I will not be joining.
+我今天有点累/今天有点累|I'm kinda beat today.|I'm a little tired today.|I'm feeling a bit tired today.
+我累死了/我太累了/我好累|I'm beat.|I'm exhausted.|I'm very tired.
+我饿死了/我好饿|I'm starving.|I'm starving.|I'm very hungry.
+我先走了/我得走了|I gotta head out.|I've gotta go.|I need to leave now.
+没事/没事儿/没关系/没事的|It's all good.|No worries.|That's all right.
+没问题/没有问题|I got you.|No problem.|That works for me.
+好的/好啊/好吧/行啊/可以啊|Bet.|Sounds good.|All right.
+说定了/就这么定了|Bet, it's a deal.|It's a deal.|Agreed.
+别担心/不用担心|Don't sweat it.|Don't worry.|Please don't worry.
+我的错/是我的错/不好意思我错了|My bad.|That's on me.|That was my mistake.
+我懂你/我懂你的意思/我明白你的意思|I feel you.|I get what you mean.|I understand what you mean.
+我也是/我也一样|Same here.|Me too.|Likewise.
+真的很感谢你/太感谢你了|I really appreciate you.|Thanks so much.|Thank you very much.
+谢谢/谢谢你/多谢|Appreciate it.|Thanks!|Thank you.
+兄弟谢谢你/谢谢你兄弟/谢了兄弟|Appreciate you, bro.|Thanks, man.|Thank you, my friend.
+兄弟你在哪/兄弟你在哪儿|Yo, where you at, bro?|Hey man, where are you?|Where are you, my friend?
+兄弟你在干嘛/兄弟你在干什么|Yo, what you up to, bro?|Hey man, what are you up to?|What are you doing, my friend?
+兄弟今晚出来玩吗/兄弟今晚一起出去玩吗|Yo, you tryna hang tonight, bro?|Hey man, wanna hang out tonight?|Would you like to go out tonight, my friend?
+真的假的/你认真的吗/真的吗|For real?|Are you serious?|Is that true?
+我没开玩笑/我认真的/我是认真的|I'm dead serious.|I'm serious.|I'm being serious.
+我没骗你/我说的是真的|No cap, I'm telling the truth.|I'm telling you the truth.|I'm telling the truth.
+我没开玩笑这首歌太好听了/我没开玩笑这首歌真的很好听|I'm serious, this track is fire.|Seriously, I love this song.|I'm serious, this is an excellent song.
+这首歌真好听/这首歌好好听/这首歌太好听了/这首歌很好听/这首歌真的很好听/这首歌真不错/这首歌好听|This track is fire.|This song is so good.|This is a great song.
+这首歌太炸了/这首歌太牛了/这首歌太顶了|This track goes crazy!|This song is amazing!|This song is outstanding.
+我喜欢这首歌/我很喜欢这首歌|I'm feeling this track.|I really like this song.|I like this song very much.
+这个节奏太棒了/这个节奏太赞了/这个伴奏太棒了/这个伴奏太炸了|This beat goes hard.|This beat is amazing.|This is an excellent beat.
+太酷了/太棒了/太牛了/太帅了|That's fire!|That's awesome!|That's excellent.
+你太厉害了/你太牛了/你真厉害|You're on another level.|You're amazing!|That's very impressive.
+你今天穿得真好看/你今天穿的真好看|That fit looks good on you.|I love your outfit today.|You look very nice today.
+别骗我/别忽悠我|Don't play me.|Don't lie to me.|Please be honest with me.
+别闹了/别开玩笑了|Quit playing.|Stop joking around.|Please stop joking.
+我想你了/我好想你|I've been missing you.|I miss you.|I miss you.
+我爱你|I love you.|I love you.|I love you.
+我不知道/我也不知道|I dunno.|I don't know.|I do not know.
+我不想去/我不想去了|I don't wanna go.|I don't want to go.|I do not want to go.
+等一下/稍等一下/等我一下|Hold up a sec.|Give me a second.|Just a moment, please.
+我请客/今天我请客/这顿我请|I got this one.|It's on me.|This is my treat.
+晚安/晚安啦|Night, sleep tight.|Good night!|Good night.
+早上好/早安|Morning!|Good morning!|Good morning.

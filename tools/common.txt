@@ -1,0 +1,215 @@
+你好 99000 ni hao
+你好吗 20000 ni hao ma
+你好世界 2200 ni hao shi jie
+我爱你 15000 wo ai ni
+我也是 13000 wo ye shi
+我觉得 18000 wo jue de
+我知道 18000 wo zhi dao
+你在哪 8000 ni zai na
+怎么了 9000 zen me le
+没关系 19000 mei guan xi
+没问题 22000 mei wen ti
+好的 41000 hao de
+行 52000 xing
+微信 22000 wei xin
+小米 13000 xiao mi
+搜狗 8000 sou gou
+输入法 15000 shu ru fa
+拼音 12000 pin yin
+语音 23000 yu yin
+翻译 22000 fan yi
+中文 21000 zhong wen
+英文 22000 ying wen
+美式 9000 mei shi
+英语 25000 ying yu
+嘻哈 8000 xi ha
+俚语 8000 li yu
+在干嘛 14000 zai gan ma
+你在干嘛 10000 ni zai gan ma
+今晚 28000 jin wan
+一起 30000 yi qi
+待会儿 7500 dai hui er
+吃饭 17000 chi fan
+哈哈 38000 ha ha
+哈哈哈 33000 ha ha ha
+今天 90000 jin tian
+明天 68000 ming tian
+谢谢 66000 xie xie
+晚安 16000 wan an
+早上好 11000 zao shang hao
+朋友 24000 peng you
+兄弟 20000 xiong di
+真的 36000 zhen de
+可以 98000 ke yi
+打车 8500 da che
+手机 28000 shou ji
+发消息 8000 fa xiao xi
+收到 18000 shou dao
+这首歌 8500 zhe shou ge
+太好听了 6500 tai hao ting le
+我马上到 9000 wo ma shang dao
+今天晚上 55000 jin tian wan shang
+今天我 6200 jin tian wo
+今天玩 5500 jin tian wan
+截图我 4100 jie tu wo
+明天晚上 4300 ming tian wan shang
+昨天晚上 4300 zuo tian wan shang
+今天下午 4300 jin tian xia wu
+今天早上 4300 jin tian zao shang
+今天中午 4300 jin tian zhong wu
+这个星期 4300 zhe ge xing qi
+这个周末 4300 zhe ge zhou mo
+下个星期 4300 xia ge xing qi
+有时间 4300 you shi jian
+没时间 4300 mei shi jian
+今天天气 4300 jin tian tian qi
+今天天气很好 4300 jin tian tian qi hen hao
+今天天气怎么样 4300 jin tian tian qi zen me yang
+你在哪里 4300 ni zai na li
+你在干什么 4300 ni zai gan shen me
+我不知道 4300 wo bu zhi dao
+知道了 4300 zhi dao le
+没事的 4300 mei shi de
+没事儿 4300 mei shi er
+你说的 4300 ni shuo de
+对不起 4300 dui bu qi
+不好意思 4300 bu hao yi si
+我想你了 4300 wo xiang ni le
+我喜欢你 4300 wo xi huan ni
+我也爱你 4300 wo ye ai ni
+我想去 15000 wo xiang qu
+我想吃 4300 wo xiang chi
+我想说 4300 wo xiang shuo
+我想要 4300 wo xiang yao
+我想知道 4300 wo xiang zhi dao
+你觉得 4300 ni jue de
+我觉得 4300 wo jue de
+我知道了 4300 wo zhi dao le
+没什么 4300 mei shen me
+我现在 4300 wo xian zai
+什么时候 4300 shen me shi hou
+什么意思 4300 shen me yi si
+什么时候到 4300 shen me shi hou dao
+你什么时候到 4300 ni shen me shi hou dao
+你吃饭了吗 4300 ni chi fan le ma
+晚上好 4300 wan shang hao
+晚上见 4300 wan shang jian
+明天见 4300 ming tian jian
+明天早上 4300 ming tian zao shang
+早安 4300 zao an
+今天晚上有空吗 4300 jin tian wan shang you kong ma
+今晚有空吗 4300 jin wan you kong ma
+你有空吗 4300 ni you kong ma
+你吃了吗 4300 ni chi le ma
+在哪里 4300 zai na li
+在干什么 4300 zai gan shen me
+怎么回事 4300 zen me hui shi
+没有问题 4300 mei you wen ti
+太好了 4300 tai hao le
+你怎么样 4300 ni zen me yang
+你说什么 4300 ni shuo shen me
+超级小爱 4300 chao ji xiao ai
+小爱同学 4300 xiao ai tong xue
+小米手机 4300 xiao mi shou ji
+搜狗输入法 4300 sou gou shu ru fa
+小米输入法 4300 xiao mi shu ru fa
+语音输入法 4300 yu yin shu ru fa
+中文输入法 4300 zhong wen shu ru fa
+中文拼音 4300 zhong wen pin yin
+人工智能 4300 ren gong zhi neng
+语言模型 4300 yu yan mo xing
+聊天记录 4300 liao tian ji lu
+英语口语 4300 ying yu kou yu
+美式英语 4300 mei shi ying yu
+语音翻译 4300 yu yin fan yi
+语音输入 4300 yu yin shu ru
+语音识别 4300 yu yin shi bie
+语音转文字 4300 yu yin zhuai wen zi
+文字输入 4300 wen zi shu ru
+输入方式 4300 shu ru fang shi
+输入法 4300 shu ru fa
+联想词 4300 lian xiang ci
+预想词 4300 yu xiang ci
+分词 4300 fen ci
+拼音输入法 4300 pin yin shu ru fa
+常用词 4300 chang yong ci
+常用语 4300 chang yong yu
+自定义 4300 zi ding yi
+缩写 4300 suo xie
+中文翻译 4300 zhong wen fan yi
+英文翻译 4300 ying wen fan yi
+中译英 4300 zhong yi ying
+没办法 4300 mei ban fa
+真的很 4300 zhen de hen
+兄弟们 4300 xiong di men
+回头见 4300 hui tou jian
+一会儿 4300 yi hui er
+一会见 4300 yi hui jian
+一会儿见 4300 yi hui er jian
+等一下 4300 deng yi xia
+好的好的 4300 hao de hao de
+好久不见 4300 hao jiu bu jian
+注意安全 4300 zhu yi an quan
+路上小心 4300 lu shang xiao xin
+在路上 4300 zai lu shang
+我到了 4300 wo dao le
+马上到 4300 ma shang dao
+早点休息 4300 zao dian xiu xi
+辛苦了 4300 xin ku le
+中华人民共和国 4300 zhong hua ren min gong he guo
+长江大桥 4300 chang jiang da qiao
+南京市长江大桥 4300 nan jing shi zhang jiang da qiao
+我爱中国 4300 wo ai zhong guo
+北京大学 4300 bei jing da xue
+北京天安门 4300 bei jing tian an men
+我爱北京天安门 4300 wo ai bei jing tian an men
+重庆火锅 4300 chong qing huo guo
+银行卡 4300 yin hang ka
+西安 14000 xi an
+长安 4300 chang an
+方案 4300 fang an
+翻译一下 4300 fan yi yi xia
+请问一下 4300 qing wen yi xia
+一起来 4300 yi qi lai
+一起去 4300 yi qi qu
+一起吃饭 4300 yi qi chi fan
+出去玩 4300 chu qu wan
+打游戏 4300 da you xi
+上班了 4300 shang ban le
+下班了 4300 xia ban le
+回家了 4300 hui jia le
+不客气 4300 bu ke qi
+谢谢你 4300 xie xie ni
+没关系 4300 mei guan xi
+真的很棒 4300 zhen de hen bang
+太厉害了 4300 tai li hai le
+说实话 4300 shuo shi hua
+咱们一起 4300 zan men yi qi
+想不想 4300 xiang bu xiang
+好不好 4300 hao bu hao
+没想到 4300 mei xiang dao
+不知道 4300 bu zhi dao
+可以吗 4300 ke yi ma
+可以的 4300 ke yi de
+没有啊 4300 mei you a
+还可以 4300 hai ke yi
+在家吗 4300 zai jia ma
+我在家 4300 wo zai jia
+我在公司 4300 wo zai gong si
+有空吗 4300 you kong ma
+吃饭了吗 4300 chi fan le ma
+你去哪儿 4300 ni qu na er
+没关系的 4300 mei guan xi de
+你是谁 4300 ni shi shui
+中国人 4300 zhong guo ren
+我们一起 4300 wo men yi qi
+这首歌太好听了 4300 zhe shou ge tai hao ting le
+这首歌真好听 4300 zhe shou ge zhen hao ting
+今晚一起吃饭吗 4300 jin wan yi qi chi fan ma
+今天晚上一起吃饭吗 4300 jin tian wan shang yi qi chi fan ma
+今晚出来玩吗 4300 jin wan chu lai wan ma
+我们明天见 4300 wo men ming tian jian
+我马上就到 4300 wo ma shang jiu dao
+对了 4300 dui le
+还有一个 4300 hai you yi ge
+你说得对 4300 ni shuo de dui

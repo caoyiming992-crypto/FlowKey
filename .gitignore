@@ -1,0 +1,16 @@
+/build/
+/cache/
+*.jks
+*.apk
+*.idsig
+__pycache__/
+*.pyc
+/.local-build/
+/.venv/
+/local.properties
+*.keystore
+*.p12
+*.pem
+.env
+.env.*
+/tools/chats.txt

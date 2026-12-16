@@ -1,0 +1,9 @@
+# Linux x86_64, Python 3.12
+-r requirements.txt
+coloredlogs==15.0.1
+flatbuffers==26.12.11
+humanfriendly==10.1
+mpmath==1.3.0
+packaging==26.4
+protobuf==7.37.0
+sympy==1.14.0

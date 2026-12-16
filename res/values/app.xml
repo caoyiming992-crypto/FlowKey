@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Flow 语音输入法</string>
+    <string name="subtype">中文拼音 · English</string>
+    <style name="FlowTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">#F4F6FA</item>
+        <item name="android:statusBarColor">#F4F6FA</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:navigationBarColor">#E6E8EB</item>
+        <item name="android:colorAccent">#146EFA</item>
+    </style>
+</resources>
