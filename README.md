@@ -6,10 +6,17 @@ Android 原生 InputMethodService 测试版。详见 [使用说明](使用说明
 
 本项目包含中文全键盘、个性化选词与缩写、离线语音识别、中译英、口语风格和可选的 OpenAI API。Android 8.0 及以上的 ARM64 手机可使用 0.4 版。详细的启用方法见[使用说明](使用说明.md)。
 
+**想直接安装**，请[下载项目 ZIP](https://github.com/caoyiming992-crypto/FlowKey/archive/refs/heads/main.zip) 并完整解压，或用下面的 Git 命令拉取。原签名安装包随项目分成三卷，无需编译或另外下载模型。请勿把单个分卷改名安装。
+
 ```bash
 git clone https://github.com/caoyiming992-crypto/FlowKey.git
 cd FlowKey
 ```
+
+- **Windows** 下进入 `install` 文件夹，双击 `restore-apk.cmd`。出现 `SHA-256 OK` 后即可使用。
+- **macOS、Linux 或 WSL** 下在项目根目录运行 `bash install/restore-apk.sh`。
+
+两个脚本都在本机合并分卷并核对 [SHA-256](install/SHA256SUMS.txt)。把生成的 **`install/FlowKey-0.4-arm64.apk`** 传到手机安装，打开「Flow 语音输入法」按提示启用。签名证书 SHA-256 为 `ba8ee112954dc817cb88e3bd1b05bf71ab03d7b9499a11a11e30f2188c46a872`。
 
 ## 在新电脑上构建
 
